@@ -310,6 +310,51 @@
     background: var(--accent-soft);
   }
 
+  /* ── Turnaround ── */
+  .turnaround {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.6rem 1.3rem;
+  }
+  .turnaround ul { list-style: none; }
+  .turnaround li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px dashed var(--border);
+    font-size: 0.95rem;
+  }
+  .turnaround li .phase small {
+    display: block;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+  .turnaround li .days {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .turnaround li.total {
+    border-bottom: none;
+    border-top: 1px solid var(--border-accent);
+    margin-top: 0.2rem;
+  }
+  .turnaround li.total .phase {
+    font-family: 'Instrument Serif', serif;
+    font-size: 1.2rem;
+  }
+  .turnaround-note {
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    font-style: italic;
+    text-align: center;
+    margin-top: 0.6rem;
+  }
+
   /* ── Specifications ── */
   .specs-note {
     color: var(--text-muted);
@@ -484,8 +529,8 @@
           <p>Payment is required at this point, as the animation goes to a voice actor who needs to be paid.</p>
         </li>
         <li>
-          <h3>Voice acting <span class="tag">a few days &ndash; 1+ week</span></h3>
-          <p>VA can take anywhere from a few days to over a week.</p>
+          <h3>Voice acting <span class="tag">1&ndash;7 days</span></h3>
+          <p>VA usually takes anywhere from a day to a week, depending on the voice actor.</p>
         </li>
         <li>
           <h3>Post &amp; delivery</h3>
@@ -493,6 +538,20 @@
         </li>
       </ol>
     </div>
+  </section>
+
+  <section id="turnaround">
+    <h2>Turnaround <small>rough estimate</small></h2>
+    <div class="turnaround">
+      <ul>
+        <li><span class="phase">Animation<small>depends on how difficult the animation is</small></span><span class="days">2&ndash;5 days</span></li>
+        <li><span class="phase">Rendering</span><span class="days">1&ndash;2 days</span></li>
+        <li><span class="phase">Voice acting<small>depends on the voice actor's schedule</small></span><span class="days">1&ndash;7 days</span></li>
+        <li><span class="phase">Post work &amp; upload</span><span class="days">~1 day</span></li>
+        <li class="total"><span class="phase">Total</span><span class="days">about 5&ndash;15 days</span></li>
+      </ul>
+    </div>
+    <p class="turnaround-note">Time spent waiting on WIP feedback isn't included.</p>
   </section>
 
   <section id="specifications">
